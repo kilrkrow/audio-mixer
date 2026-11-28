@@ -89,4 +89,4 @@ Start with Windows).
 
 ## License
 
-Public KilrKrow project. No license file is included yet, so all rights are reserved.
+MIT license with the Commons Clause condition: you may use, modify and share it, but not sell it or a service built on it. See [LICENSE](LICENSE). Copyright (c) 2026 kilrkrow.
