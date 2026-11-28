@@ -89,4 +89,4 @@ Start with Windows).
 
 ## License
 
-MIT license with the Commons Clause condition: you may use, modify and share it, but not sell it or a service built on it. See [LICENSE](LICENSE). Copyright (c) 2026 kilrkrow.
+Free to use for anyone, personal or business: see LICENSE-BINARIES.md. The source code is licensed under the PolyForm Noncommercial License 1.0.0 (LICENSE): you may not use or incorporate it in a commercial product or project. For other licensing, contact kilrkrow on GitHub (https://github.com/kilrkrow).
